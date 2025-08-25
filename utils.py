@@ -1,16 +1,16 @@
 
-JSM_STATE_FILE = "state.json"
+JSM_STATE_FILE = "state_iac_dev_vms_VMTYPE_disks.json"
 
 CUSTOM_FIELDS_TO_CREATE = [
     {
-        "name": "vm_provisioning_disk_size",
+        "name": "env_vm_VMTYPE_resource_plus_disk_size_gb",
         "description": "La taille du disque à attacher à une VM",
         "type": "com.atlassian.jira.plugin.system.customfieldtypes:float",
         "searcherKey": "com.atlassian.jira.plugin.system.customfieldtypes:exactnumber",
         "defaultValue": 20
     },
     {
-        "name": "vm_provisioning_disk_fs_type",
+        "name": "env_vm_VMTYPE_resource_plus_disk_fs_type",
         "description": "Le type de file system du disque à attacher à une VM",
         "type": "com.atlassian.jira.plugin.system.customfieldtypes:select",
         "searcherKey": "com.atlassian.jira.plugin.system.customfieldtypes:multiselectsearcher",
@@ -26,7 +26,7 @@ CUSTOM_FIELDS_TO_CREATE = [
         "defaultValue": "NFS",
     },
     {
-        "name": "vm_provisioning_disk_mount_point",
+        "name": "env_vm_VMTYPE_resource_plus_disk_mount_point",
         "description": "Le point de montage du disque à attacher à une VM",
         "type": "com.atlassian.jira.plugin.system.customfieldtypes:textfield",
         "searcherKey": "com.atlassian.jira.plugin.system.customfieldtypes:textsearcher",

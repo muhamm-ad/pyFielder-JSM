@@ -1,0 +1,224 @@
+{
+  "custom_fields": {
+    "env_vm_be_resource_plus_disk_size_gb_1": {
+      "id": "customfield_18400",
+      "context_id": "18719",
+      "options": []
+    },
+    "env_vm_be_resource_plus_disk_fs_type_1": {
+      "id": "customfield_18401",
+      "context_id": "18720",
+      "options": [
+        {
+          "value": "NFS",
+          "id": "233340"
+        },
+        {
+          "value": "XFS",
+          "id": "233341"
+        },
+        {
+          "value": "ZFS",
+          "id": "233342"
+        },
+        {
+          "value": "EXT4",
+          "id": "233343"
+        },
+        {
+          "value": "EXT3",
+          "id": "233344"
+        },
+        {
+          "value": "EXT2",
+          "id": "233345"
+        },
+        {
+          "value": "BTRFS",
+          "id": "233346"
+        }
+      ]
+    },
+    "env_vm_be_resource_plus_disk_mount_point_1": {
+      "id": "customfield_18402",
+      "context_id": "18721",
+      "options": []
+    },
+    "env_vm_be_resource_plus_disk_size_gb_2": {
+      "id": "customfield_18403",
+      "context_id": "18722",
+      "options": []
+    },
+    "env_vm_be_resource_plus_disk_fs_type_2": {
+      "id": "customfield_18404",
+      "context_id": "18723",
+      "options": [
+        {
+          "value": "NFS",
+          "id": "233347"
+        },
+        {
+          "value": "XFS",
+          "id": "233348"
+        },
+        {
+          "value": "ZFS",
+          "id": "233349"
+        },
+        {
+          "value": "EXT4",
+          "id": "233350"
+        },
+        {
+          "value": "EXT3",
+          "id": "233351"
+        },
+        {
+          "value": "EXT2",
+          "id": "233352"
+        },
+        {
+          "value": "BTRFS",
+          "id": "233353"
+        }
+      ]
+    },
+    "env_vm_be_resource_plus_disk_mount_point_2": {
+      "id": "customfield_18405",
+      "context_id": "18724",
+      "options": []
+    },
+    "env_vm_be_resource_plus_disk_size_gb_3": {
+      "id": "customfield_18406",
+      "context_id": "18725",
+      "options": []
+    },
+    "env_vm_be_resource_plus_disk_fs_type_3": {
+      "id": "customfield_18407",
+      "context_id": "18726",
+      "options": [
+        {
+          "value": "NFS",
+          "id": "233354"
+        },
+        {
+          "value": "XFS",
+          "id": "233355"
+        },
+        {
+          "value": "ZFS",
+          "id": "233356"
+        },
+        {
+          "value": "EXT4",
+          "id": "233357"
+        },
+        {
+          "value": "EXT3",
+          "id": "233358"
+        },
+        {
+          "value": "EXT2",
+          "id": "233359"
+        },
+        {
+          "value": "BTRFS",
+          "id": "233360"
+        }
+      ]
+    },
+    "env_vm_be_resource_plus_disk_mount_point_3": {
+      "id": "customfield_18408",
+      "context_id": "18727",
+      "options": []
+    },
+    "env_vm_be_resource_plus_disk_size_gb_4": {
+      "id": "customfield_18409",
+      "context_id": "18728",
+      "options": []
+    },
+    "env_vm_be_resource_plus_disk_fs_type_4": {
+      "id": "customfield_18410",
+      "context_id": "18729",
+      "options": [
+        {
+          "value": "NFS",
+          "id": "233361"
+        },
+        {
+          "value": "XFS",
+          "id": "233362"
+        },
+        {
+          "value": "ZFS",
+          "id": "233363"
+        },
+        {
+          "value": "EXT4",
+          "id": "233364"
+        },
+        {
+          "value": "EXT3",
+          "id": "233365"
+        },
+        {
+          "value": "EXT2",
+          "id": "233366"
+        },
+        {
+          "value": "BTRFS",
+          "id": "233367"
+        }
+      ]
+    },
+    "env_vm_be_resource_plus_disk_mount_point_4": {
+      "id": "customfield_18411",
+      "context_id": "18730",
+      "options": []
+    },
+    "env_vm_be_resource_plus_disk_size_gb_5": {
+      "id": "customfield_18412",
+      "context_id": "18731",
+      "options": []
+    },
+    "env_vm_be_resource_plus_disk_fs_type_5": {
+      "id": "customfield_18413",
+      "context_id": "18732",
+      "options": [
+        {
+          "value": "NFS",
+          "id": "233368"
+        },
+        {
+          "value": "XFS",
+          "id": "233369"
+        },
+        {
+          "value": "ZFS",
+          "id": "233370"
+        },
+        {
+          "value": "EXT4",
+          "id": "233371"
+        },
+        {
+          "value": "EXT3",
+          "id": "233372"
+        },
+        {
+          "value": "EXT2",
+          "id": "233373"
+        },
+        {
+          "value": "BTRFS",
+          "id": "233374"
+        }
+      ]
+    },
+    "env_vm_be_resource_plus_disk_mount_point_5": {
+      "id": "customfield_18414",
+      "context_id": "18733",
+      "options": []
+    }
+  }
+}
