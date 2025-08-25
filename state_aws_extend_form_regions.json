@@ -1,0 +1,226 @@
+{
+  "custom_fields": {
+    "aws_provisioning_region_dev_env_list_1": {
+      "id": "customfield_18257",
+      "context_id": "18576",
+      "options": [
+        {
+          "value": "ap-south-1",
+          "id": "228378"
+        },
+        {
+          "value": "ap-northeast-3",
+          "id": "228379"
+        },
+        {
+          "value": "ap-northeast-2",
+          "id": "228380"
+        },
+        {
+          "value": "ap-southeast-1",
+          "id": "228381"
+        },
+        {
+          "value": "ap-southeast-2",
+          "id": "228382"
+        },
+        {
+          "value": "ap-northeast-1",
+          "id": "228383"
+        },
+        {
+          "value": "ca-central-1",
+          "id": "228384"
+        },
+        {
+          "value": "eu-central-1",
+          "id": "228385"
+        },
+        {
+          "value": "eu-west-1",
+          "id": "228386"
+        },
+        {
+          "value": "eu-west-2",
+          "id": "228387"
+        },
+        {
+          "value": "eu-west-3",
+          "id": "228388"
+        },
+        {
+          "value": "eu-north-1",
+          "id": "228389"
+        },
+        {
+          "value": "sa-east-1",
+          "id": "228390"
+        },
+        {
+          "value": "us-west-1",
+          "id": "228391"
+        },
+        {
+          "value": "us-east-1",
+          "id": "228392"
+        },
+        {
+          "value": "us-east-2",
+          "id": "228393"
+        },
+        {
+          "value": "us-west-2",
+          "id": "228394"
+        }
+      ]
+    },
+    "aws_provisioning_region_pprd_env_list_1": {
+      "id": "customfield_18258",
+      "context_id": "18577",
+      "options": [
+        {
+          "value": "ap-south-1",
+          "id": "228395"
+        },
+        {
+          "value": "ap-northeast-3",
+          "id": "228396"
+        },
+        {
+          "value": "ap-northeast-2",
+          "id": "228397"
+        },
+        {
+          "value": "ap-southeast-1",
+          "id": "228398"
+        },
+        {
+          "value": "ap-southeast-2",
+          "id": "228399"
+        },
+        {
+          "value": "ap-northeast-1",
+          "id": "228400"
+        },
+        {
+          "value": "ca-central-1",
+          "id": "228401"
+        },
+        {
+          "value": "eu-central-1",
+          "id": "228402"
+        },
+        {
+          "value": "eu-west-1",
+          "id": "228403"
+        },
+        {
+          "value": "eu-west-2",
+          "id": "228404"
+        },
+        {
+          "value": "eu-west-3",
+          "id": "228405"
+        },
+        {
+          "value": "eu-north-1",
+          "id": "228406"
+        },
+        {
+          "value": "sa-east-1",
+          "id": "228407"
+        },
+        {
+          "value": "us-west-1",
+          "id": "228408"
+        },
+        {
+          "value": "us-east-1",
+          "id": "228409"
+        },
+        {
+          "value": "us-east-2",
+          "id": "228410"
+        },
+        {
+          "value": "us-west-2",
+          "id": "228411"
+        }
+      ]
+    },
+    "aws_provisioning_region_prod_env_list_1": {
+      "id": "customfield_18259",
+      "context_id": "18578",
+      "options": [
+        {
+          "value": "ap-south-1",
+          "id": "228412"
+        },
+        {
+          "value": "ap-northeast-3",
+          "id": "228413"
+        },
+        {
+          "value": "ap-northeast-2",
+          "id": "228414"
+        },
+        {
+          "value": "ap-southeast-1",
+          "id": "228415"
+        },
+        {
+          "value": "ap-southeast-2",
+          "id": "228416"
+        },
+        {
+          "value": "ap-northeast-1",
+          "id": "228417"
+        },
+        {
+          "value": "ca-central-1",
+          "id": "228418"
+        },
+        {
+          "value": "eu-central-1",
+          "id": "228419"
+        },
+        {
+          "value": "eu-west-1",
+          "id": "228420"
+        },
+        {
+          "value": "eu-west-2",
+          "id": "228421"
+        },
+        {
+          "value": "eu-west-3",
+          "id": "228422"
+        },
+        {
+          "value": "eu-north-1",
+          "id": "228423"
+        },
+        {
+          "value": "sa-east-1",
+          "id": "228424"
+        },
+        {
+          "value": "us-west-1",
+          "id": "228425"
+        },
+        {
+          "value": "us-east-1",
+          "id": "228426"
+        },
+        {
+          "value": "us-east-2",
+          "id": "228427"
+        },
+        {
+          "value": "us-west-2",
+          "id": "228428"
+        }
+      ]
+    }
+  }
+}
