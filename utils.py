@@ -1,5 +1,5 @@
 
-JSM_STATE_FILE = "state_iac_dev_vms_VMFUNCT_disks.json"
+JSM_STATE_FILE = "state_iac_dev_vms_VMFUNCT_add_disk.json"
 
 CUSTOM_FIELDS_TO_CREATE = [
     {
