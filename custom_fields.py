@@ -463,15 +463,27 @@ def create_cf(field_data, verbose: bool = True):
 def create_custom_fields(custom_field_to_create: List[Dict], iterations: int, verbose: bool = True):
     result = {}
     
-    for num in range(1, iterations + 1):
+    # If iterations is 0 or None, create fields without index
+    if iterations <= 0:
         for new_field in custom_field_to_create:
-            new_field_name = f"{new_field['name']}_{num}"
             new_field_copy = copy.deepcopy(new_field)
-            new_field_copy["name"] = new_field_name
+            # Keep original name without index
+            new_field_name = new_field['name']
 
             created_field_id, context_id = create_cf(new_field_copy, verbose=verbose)
             field_info = create_field_info_dict(new_field_copy, context_id, created_field_id)
             result[new_field_name] = field_info
+    else:
+        # Original logic with iterations
+        for num in range(1, iterations + 1):
+            for new_field in custom_field_to_create:
+                new_field_name = f"{new_field['name']}_{num}"
+                new_field_copy = copy.deepcopy(new_field)
+                new_field_copy["name"] = new_field_name
+
+                created_field_id, context_id = create_cf(new_field_copy, verbose=verbose)
+                field_info = create_field_info_dict(new_field_copy, context_id, created_field_id)
+                result[new_field_name] = field_info
 
     if verbose:
         print("\nDONE CREATING CUSTOM FIELDS!")

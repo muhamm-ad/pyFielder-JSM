@@ -41,7 +41,7 @@ This project automates the creation and deletion of custom fields in Jira Servic
 Run the main script with the desired action:
 
 ```bash
-python main.py apply --iterations 5
+python main.py apply
 ```
 
 - `apply`: Creates or updates the custom fields as defined in `utils.py`.
@@ -49,13 +49,19 @@ python main.py apply --iterations 5
 
 ### Options
 
-- `--iterations, -n N` : Number of custom fields to create (default: 1)
+- `--iterations, -n N` : Number of custom fields to create (default: 0 - creates fields without index)
 - `--state-file, -f FILE` : Path to state file (default: state.json)
 - `--verbose, -v` : Enable detailed messages for field creation and deletion
 
 ### Examples
 
-- Create configuration for 5 custom fields:
+- Create configuration without index (default behavior):
+
+  ```bash
+  python main.py apply
+  ```
+
+- Create configuration for 5 custom fields with index:
 
   ```bash
   python main.py apply --iterations 5

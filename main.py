@@ -132,8 +132,8 @@ def main():
         "--iterations",
         "-n",
         type=int,
-        help="Number of custom fields to create (default: 1)",
-        default=1,
+        help="Number of custom fields to create (default: 0 - creates fields without index)",
+        default=0,
         metavar="N",
     )
 
@@ -157,8 +157,8 @@ def main():
         JSM_STATE_FILE = args.state_file
 
     # Validate argument value
-    if args.iterations <= 0:
-        print("Error: iterations must be a positive number")
+    if args.iterations < 0:
+        print("Error: iterations must be a non-negative number")
         sys.exit(1)
 
     if args.action == "apply":
