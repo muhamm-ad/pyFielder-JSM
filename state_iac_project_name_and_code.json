@@ -1,0 +1,483 @@
+{
+  "custom_fields": {
+    "iac_project_name_and_code": {
+      "id": "customfield_19759",
+      "context_id": "20079",
+      "options": [
+        {
+          "parent_option_value": "appli15nov | app15",
+          "parent_option_id": "295243",
+          "child_options": [
+            {
+              "value": "dev",
+              "id": "295311"
+            },
+            {
+              "value": "prd",
+              "id": "295312"
+            },
+            {
+              "value": "ppd",
+              "id": "295313"
+            },
+            {
+              "value": "rec",
+              "id": "295314"
+            },
+            {
+              "value": "int",
+              "id": "295315"
+            },
+            {
+              "value": "tst",
+              "id": "295316"
+            },
+            {
+              "value": "for",
+              "id": "295317"
+            }
+          ]
+        },
+        {
+          "parent_option_value": "audit31oct | aud30",
+          "parent_option_id": "295244",
+          "child_options": [
+            {
+              "value": "dev",
+              "id": "295318"
+            },
+            {
+              "value": "prd",
+              "id": "295319"
+            },
+            {
+              "value": "ppd",
+              "id": "295320"
+            },
+            {
+              "value": "rec",
+              "id": "295321"
+            },
+            {
+              "value": "int",
+              "id": "295322"
+            },
+            {
+              "value": "tst",
+              "id": "295323"
+            },
+            {
+              "value": "for",
+              "id": "295324"
+            }
+          ]
+        },
+        {
+          "parent_option_value": "aws | 3awso",
+          "parent_option_id": "295245",
+          "child_options": [
+            {
+              "value": "dev",
+              "id": "295325"
+            },
+            {
+              "value": "prd",
+              "id": "295326"
+            },
+            {
+              "value": "ppd",
+              "id": "295327"
+            },
+            {
+              "value": "rec",
+              "id": "295328"
+            },
+            {
+              "value": "int",
+              "id": "295329"
+            },
+            {
+              "value": "tst",
+              "id": "295330"
+            },
+            {
+              "value": "for",
+              "id": "295331"
+            }
+          ]
+        },
+        {
+          "parent_option_value": "bnpl | 6bnpl",
+          "parent_option_id": "295246",
+          "child_options": [
+            {
+              "value": "dev",
+              "id": "295332"
+            },
+            {
+              "value": "prd",
+              "id": "295333"
+            },
+            {
+              "value": "ppd",
+              "id": "295334"
+            },
+            {
+              "value": "rec",
+              "id": "295335"
+            },
+            {
+              "value": "int",
+              "id": "295336"
+            },
+            {
+              "value": "tst",
+              "id": "295337"
+            },
+            {
+              "value": "for",
+              "id": "295338"
+            }
+          ]
+        },
+        {
+          "parent_option_value": "centreon | 4cent",
+          "parent_option_id": "295247",
+          "child_options": [
+            {
+              "value": "dev",
+              "id": "295339"
+            },
+            {
+              "value": "prd",
+              "id": "295340"
+            },
+            {
+              "value": "ppd",
+              "id": "295341"
+            },
+            {
+              "value": "rec",
+              "id": "295342"
+            }
+          ]
+        },
+        {
+          "parent_option_value": "crm | 5crma",
+          "parent_option_id": "295248",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "csps_test5 | csps5",
+          "parent_option_id": "295249",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "ddos | 8ddos",
+          "parent_option_id": "295250",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "fortinet fsso collector agent | 8fsso",
+          "parent_option_id": "295251",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "graylog | grlog",
+          "parent_option_id": "295252",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "h\u00e9bergement app suivi projets g\u00e9nie civil dal | 9dala",
+          "parent_option_id": "295253",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "itops cicd gitlab | 4cicd",
+          "parent_option_id": "295254",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "jotali | jotal",
+          "parent_option_id": "295255",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "jubanti | jubal",
+          "parent_option_id": "295256",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "maxit | 6maxi",
+          "parent_option_id": "295257",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "megamon | 9mmon",
+          "parent_option_id": "295258",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "micro strategy developper analytics network | 9kpcb",
+          "parent_option_id": "295259",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "oneerp | 21erp",
+          "parent_option_id": "295260",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "orange money | 6omon",
+          "parent_option_id": "295261",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "poc varonis | 8pvar",
+          "parent_option_id": "295262",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "poc vm controler altiplano | 9plan",
+          "parent_option_id": "295263",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "projecttest1 | test1",
+          "parent_option_id": "295264",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "projecttest2 | test2",
+          "parent_option_id": "295265",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "projecttest3 | test3",
+          "parent_option_id": "295266",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "projecttest4 | test4",
+          "parent_option_id": "295267",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "projecttest5 | test5",
+          "parent_option_id": "295268",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "recor ofms | 6reco",
+          "parent_option_id": "295269",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "serveur supervision nms | 9snms",
+          "parent_option_id": "295270",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "sftpartp | 2artp",
+          "parent_option_id": "295271",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "siem qradar | 8qrad",
+          "parent_option_id": "295272",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "solarwinds orion | orion",
+          "parent_option_id": "295273",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "supervision nms | 9snms",
+          "parent_option_id": "295274",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "transport | mitta",
+          "parent_option_id": "295275",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "upgrade centreon 24 | 4cent",
+          "parent_option_id": "295276",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "voice bot | 5vbot",
+          "parent_option_id": "295277",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "voicebot | 5vbot",
+          "parent_option_id": "295278",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "adddisk | 4disk",
+          "parent_option_id": "295279",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "andandoo | 6ando",
+          "parent_option_id": "295280",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "ap22octobre | ap22o",
+          "parent_option_id": "295281",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "appli8qrad | 8qrad",
+          "parent_option_id": "295282",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "applibnpl | 6bnpl",
+          "parent_option_id": "295283",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "dataiku | 1diku",
+          "parent_option_id": "295284",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "dbaas | 3dbas",
+          "parent_option_id": "295285",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "ebawlz-mzrebond | 2mzwz",
+          "parent_option_id": "295286",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "formation ansible | ansbl",
+          "parent_option_id": "295287",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "formationdfcsql | 9fdfc",
+          "parent_option_id": "295288",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "fortinetfsso | 8fsso",
+          "parent_option_id": "295289",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "graylog | 8gral",
+          "parent_option_id": "295290",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "m365 | 7m365",
+          "parent_option_id": "295291",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "mediationzone | 2nwmz",
+          "parent_option_id": "295292",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "nessico | 5ness",
+          "parent_option_id": "295293",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "nnsdprod | nsprd",
+          "parent_option_id": "295294",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "orane money | 6omon",
+          "parent_option_id": "295295",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "pwflxtst | pflx0",
+          "parent_option_id": "295296",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "serveurs ftp mise a disposition factures | 2artp",
+          "parent_option_id": "295297",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "sftpdde | 9sftp",
+          "parent_option_id": "295298",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "sico | 5sico",
+          "parent_option_id": "295299",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "sm10 | 4sm10",
+          "parent_option_id": "295300",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "starbust | 1bust",
+          "parent_option_id": "295301",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "strategy network developer | 9kpir",
+          "parent_option_id": "295302",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "syslog-ng | 8slng",
+          "parent_option_id": "295303",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "testappli | osn21",
+          "parent_option_id": "295304",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "tests robot smc | smc24",
+          "parent_option_id": "295305",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "trainingwindows | 3twin",
+          "parent_option_id": "295306",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "upgradecentreon24",
+          "parent_option_id": "295307",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "varonis | 8pvar",
+          "parent_option_id": "295308",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "wallixcrm | wxcrm",
+          "parent_option_id": "295309",
+          "child_options": []
+        },
+        {
+          "parent_option_value": "wazuh | 8wazu",
+          "parent_option_id": "295310",
+          "child_options": []
+        }
+      ]
+    }
+  }
+}
