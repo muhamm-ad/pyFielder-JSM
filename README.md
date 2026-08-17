@@ -1,6 +1,6 @@
 # JSM Custom Field Automation
 
-This project automates the creation and deletion of custom fields in Jira Service Management (JSM) using the Jira REST API.
+Automates the creation and deletion of custom fields in Jira Service Management (JSM) using the Jira REST API.
 
 ## Features
 
@@ -82,7 +82,7 @@ To manage custom field options and default values, this script uses the Jira RES
 - If you encounter API errors, check your network and Jira API limits.
 - The state file (`jsm_state.json` by default) tracks created fields. If you manually delete fields in Jira, you may need to delete or reset this file.
 
-## 📋 Scripts Utilitaires
+## Scripts Utilitaires
 
 - [manual_clean_field.py](./manual_clean_field.py): Un script utilitaire pour nettoyer les champs personnalisés dans Jira en fonction d'un filtre de recherche.
 
